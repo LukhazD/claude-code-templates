@@ -1,0 +1,6 @@
+{
+  "description": "Environment variables for pyform API authentication. Configure PYFORM_API_KEY in your shell before using pyform commands. / Variables de entorno para autenticación con la API de pyform. Configura PYFORM_API_KEY en tu shell antes de usar los comandos pyform.",
+  "env": {
+    "PYFORM_API_KEY": "${PYFORM_API_KEY}"
+  }
+}
